@@ -1,0 +1,99 @@
+CUSTOMER CHURN ANALYSIS PROJECT Project: Turning Losses into Loyalty:
+Analyzing Churn Risk in Subscription-Based Services
+
+1.  PROJECT OVERVIEW This project analyzes customer churn for a
+    subscription-based fitness and wellness startup that offers services
+    such as yoga, gym, and nutrition programs. The goal is to understand
+    why customers leave, identify churn patterns, and provide useful
+    insights that can help management improve customer retention.
+
+2.  DATASET File name: CustomerSubscriptions.csv Total records: 5,000
+    customers Total columns: 10
+
+Columns: - CustomerID: Unique customer identifier - Name: Customer
+name - Age: Customer age - Gender: Male, Female, or Other -
+SubscriptionType: Monthly, Quarterly, or Yearly - SubscriptionDate: Date
+the subscription started - LastLoginDate: Most recent login date -
+TotalSessions: Total sessions attended - FeedbackScore: Customer
+feedback score from 1 to 10 - IsChurned: 1 = Churned, 0 = Active
+
+3.  TOOLS USED
+
+-   MySQL Workbench: Database creation, CSV import, and SQL analysis
+-   Microsoft Power BI Desktop: Data import, data checking, DAX
+    measures, and dashboard visualization
+-   CSV: Data exchange between MySQL and Power BI
+
+4.  SQL ANALYSIS The following analyses were performed:
+
+5.  Count active and churned customers by subscription type.
+
+6.  Calculate average feedback score by subscription type and gender.
+
+7.  Find customers with fewer than 5 sessions and a feedback score below
+    5.
+
+8.  Identify customers who have not logged in for at least 60 days.
+
+9.  Calculate churn rate by subscription type.
+
+10. Find the 10 customers with the earliest subscription dates (longest
+    time since subscription started).
+
+11. Analyze churn by age group.
+
+12. POWER BI DASHBOARD The planned dashboard includes:
+
+-   KPI: Total Customers
+-   KPI: Churned Customers
+-   KPI: Active Customers
+-   KPI: Churn Rate
+-   KPI: Average Feedback Score
+-   KPI: Average Days Since Last Login
+-   Donut chart: Active vs. Churned customers
+-   Bar chart: Churn rate by subscription type
+-   Line chart: Monthly churn trend
+-   Scatter chart: Feedback Score vs. Total Sessions, colored by churn
+    status
+-   Slicers: Subscription Type, Gender, and Age Group
+
+6.  CURRENT DATASET COUNTS Based on the generated dataset:
+
+-   Total customers: 5,000
+-   Active customers: 4,054
+-   Churned customers: 946
+-   Churn rate: 18.92%
+
+7.  KEY BUSINESS QUESTIONS
+
+-   Are younger customers more likely to churn?
+-   Does the Monthly subscription have a higher churn rate than
+    Quarterly or Yearly subscriptions?
+-   Is low session attendance associated with customer churn?
+-   Are customers with low feedback scores more likely to leave?
+-   Which customers may need follow-up because they have not logged in
+    recently?
+
+8.  BUSINESS RECOMMENDATIONS Recommendations should be based on the
+    results shown by the SQL queries and Power BI dashboard:
+
+-   Contact customers who have not logged in for 60 days or more.
+-   Review feedback from customers with low scores and identify service
+    issues.
+-   Encourage customers with low session attendance to re-engage with
+    suitable programs.
+-   Compare churn rates across subscription types before designing
+    retention campaigns.
+-   Use age-group analysis to make customer engagement more relevant.
+-   Monitor churn and customer feedback regularly.
+
+9.  PROJECT CONCLUSION This project uses SQL to analyze subscription
+    customer data and Power BI to present important churn indicators in
+    an interactive dashboard. The analysis can help the fitness and
+    wellness business understand customer behavior, identify groups that
+    may need attention, and make data-informed decisions to improve
+    customer loyalty.
+
+Note: The dataset is synthetic and contains fictional customer records.
+Dashboard figures and business recommendations should be interpreted as
+analysis of this sample dataset, not as real company results.
